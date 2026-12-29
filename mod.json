@@ -1,0 +1,17 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "yourname.warmup",
+    "name": "WARMUP",
+    "version": "v0.5.1",
+    "developer": "yourname",
+    "description": "WARMUP, phase 4: level retrieval and filtering.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.22.0"
+    }
+}
